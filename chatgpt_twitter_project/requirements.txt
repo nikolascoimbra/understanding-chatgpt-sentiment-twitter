@@ -1,0 +1,42 @@
+# Core data processing and analysis
+pandas>=1.5.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+joblib>=1.2.0
+
+# Deep Learning and Transformers
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+
+# Natural Language Processing
+nltk>=3.8
+emoji>=2.2.0
+gensim>=4.3.0
+bertopic>=0.15.0
+textblob>=0.17.0
+
+# Text Processing
+spacy>=3.5.0
+
+# Data Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+wordcloud>=1.9.0
+plotly>=5.14.0
+kaleido>=0.2.1
+
+# Progress bars
+tqdm>=4.64.0
+
+# Jupyter Environment
+jupyterlab>=3.6.0
+ipykernel>=6.22.0
+
+# Additional utilities
+pathlib2>=2.3.7; python_version < '3.4'
